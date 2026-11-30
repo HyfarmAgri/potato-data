@@ -1,174 +1,4 @@
 {
-  "2026-10-30": [
-    {
-      "State": "andhra-pradesh",
-      "Current_Price": 1375.0,
-      "Minimum_Price": 1075.0,
-      "Maximum_Price": 1650.0
-    },
-    {
-      "State": "assam",
-      "Current_Price": 1265.5,
-      "Minimum_Price": 1064.5,
-      "Maximum_Price": 1641.75
-    },
-    {
-      "State": "bihar",
-      "Current_Price": 1239.59,
-      "Minimum_Price": 1050.83,
-      "Maximum_Price": 1410.67
-    },
-    {
-      "State": "chandigarh",
-      "Current_Price": 875.0,
-      "Minimum_Price": 312.5,
-      "Maximum_Price": 1075.0
-    },
-    {
-      "State": "chattisgarh",
-      "Current_Price": 1442.92,
-      "Minimum_Price": 1221.25,
-      "Maximum_Price": 1698.75
-    },
-    {
-      "State": "delhi",
-      "Current_Price": 1020.0,
-      "Minimum_Price": 358.33,
-      "Maximum_Price": 1525.0
-    },
-    {
-      "State": "gujarat",
-      "Current_Price": 1208.36,
-      "Minimum_Price": 753.5,
-      "Maximum_Price": 1586.31
-    },
-    {
-      "State": "haryana",
-      "Current_Price": 894.06,
-      "Minimum_Price": 553.15,
-      "Maximum_Price": 1818.62
-    },
-    {
-      "State": "himachal-pradesh",
-      "Current_Price": 1328.99,
-      "Minimum_Price": 793.75,
-      "Maximum_Price": 1780.25
-    },
-    {
-      "State": "jammu-and-kashmir",
-      "Current_Price": 550.0,
-      "Minimum_Price": 500.0,
-      "Maximum_Price": 600.0
-    },
-    {
-      "State": "jharkhand",
-      "Current_Price": 1200.0,
-      "Minimum_Price": 1200.0,
-      "Maximum_Price": 1200.0
-    },
-    {
-      "State": "karnataka",
-      "Current_Price": 1784.62,
-      "Minimum_Price": 1334.75,
-      "Maximum_Price": 2416.12
-    },
-    {
-      "State": "kerala",
-      "Current_Price": 3091.6,
-      "Minimum_Price": 2561.75,
-      "Maximum_Price": 3754.5
-    },
-    {
-      "State": "madhya-pradesh",
-      "Current_Price": 753.34,
-      "Minimum_Price": 505.75,
-      "Maximum_Price": 1028.0
-    },
-    {
-      "State": "maharashtra",
-      "Current_Price": 1266.68,
-      "Minimum_Price": 886.25,
-      "Maximum_Price": 1773.25
-    },
-    {
-      "State": "manipur",
-      "Current_Price": 2340.83,
-      "Minimum_Price": 2040.0,
-      "Maximum_Price": 2600.0
-    },
-    {
-      "State": "meghalaya",
-      "Current_Price": 1782.56,
-      "Minimum_Price": 1291.67,
-      "Maximum_Price": 2408.33
-    },
-    {
-      "State": "mizoram",
-      "Current_Price": 0,
-      "Minimum_Price": 0,
-      "Maximum_Price": 0
-    },
-    {
-      "State": "nagaland",
-      "Current_Price": 2366.0,
-      "Minimum_Price": 2004.0,
-      "Maximum_Price": 2677.25
-    },
-    {
-      "State": "odisha",
-      "Current_Price": 1620.58,
-      "Minimum_Price": 1301.75,
-      "Maximum_Price": 1991.75
-    },
-    {
-      "State": "punjab",
-      "Current_Price": 673.86,
-      "Minimum_Price": 451.78,
-      "Maximum_Price": 1030.28
-    },
-    {
-      "State": "rajasthan",
-      "Current_Price": 857.8,
-      "Minimum_Price": 632.67,
-      "Maximum_Price": 1277.75
-    },
-    {
-      "State": "tamil-nadu",
-      "Current_Price": 3412.65,
-      "Minimum_Price": 2747.77,
-      "Maximum_Price": 3481.31
-    },
-    {
-      "State": "telangana",
-      "Current_Price": 1767.38,
-      "Minimum_Price": 1439.0,
-      "Maximum_Price": 2119.25
-    },
-    {
-      "State": "tripura",
-      "Current_Price": 1700.36,
-      "Minimum_Price": 1492.25,
-      "Maximum_Price": 2039.75
-    },
-    {
-      "State": "uttar-pradesh",
-      "Current_Price": 667.89,
-      "Minimum_Price": 567.55,
-      "Maximum_Price": 985.09
-    },
-    {
-      "State": "uttrakhand",
-      "Current_Price": 1134.0,
-      "Minimum_Price": 1007.67,
-      "Maximum_Price": 1226.67
-    },
-    {
-      "State": "west-bengal",
-      "Current_Price": 777.22,
-      "Minimum_Price": 641.44,
-      "Maximum_Price": 1130.69
-    }
-  ],
   "2026-10-31": [
     {
       "State": "andhra-pradesh",
@@ -5177,6 +5007,176 @@
       "Current_Price": 2371.11,
       "Minimum_Price": 2053.33,
       "Maximum_Price": 2633.33
+    },
+    {
+      "State": "meghalaya",
+      "Current_Price": 1982.56,
+      "Minimum_Price": 1541.67,
+      "Maximum_Price": 2558.33
+    },
+    {
+      "State": "mizoram",
+      "Current_Price": 0,
+      "Minimum_Price": 0,
+      "Maximum_Price": 0
+    },
+    {
+      "State": "nagaland",
+      "Current_Price": 2453.5,
+      "Minimum_Price": 2116.5,
+      "Maximum_Price": 2739.75
+    },
+    {
+      "State": "odisha",
+      "Current_Price": 1642.61,
+      "Minimum_Price": 1328.54,
+      "Maximum_Price": 2024.96
+    },
+    {
+      "State": "punjab",
+      "Current_Price": 677.68,
+      "Minimum_Price": 451.7,
+      "Maximum_Price": 1041.05
+    },
+    {
+      "State": "rajasthan",
+      "Current_Price": 867.92,
+      "Minimum_Price": 637.43,
+      "Maximum_Price": 1250.96
+    },
+    {
+      "State": "tamil-nadu",
+      "Current_Price": 3566.22,
+      "Minimum_Price": 2875.83,
+      "Maximum_Price": 3749.93
+    },
+    {
+      "State": "telangana",
+      "Current_Price": 1727.49,
+      "Minimum_Price": 1358.05,
+      "Maximum_Price": 2122.82
+    },
+    {
+      "State": "tripura",
+      "Current_Price": 1660.18,
+      "Minimum_Price": 1449.39,
+      "Maximum_Price": 2012.07
+    },
+    {
+      "State": "uttar-pradesh",
+      "Current_Price": 672.72,
+      "Minimum_Price": 572.52,
+      "Maximum_Price": 992.68
+    },
+    {
+      "State": "uttrakhand",
+      "Current_Price": 946.5,
+      "Minimum_Price": 770.17,
+      "Maximum_Price": 1082.92
+    },
+    {
+      "State": "west-bengal",
+      "Current_Price": 822.26,
+      "Minimum_Price": 684.05,
+      "Maximum_Price": 1175.54
+    }
+  ],
+  "2026-11-30": [
+    {
+      "State": "andhra-pradesh",
+      "Current_Price": 1375.0,
+      "Minimum_Price": 1075.0,
+      "Maximum_Price": 1600.0
+    },
+    {
+      "State": "assam",
+      "Current_Price": 1343.62,
+      "Minimum_Price": 1120.75,
+      "Maximum_Price": 1748.0
+    },
+    {
+      "State": "bihar",
+      "Current_Price": 1221.63,
+      "Minimum_Price": 1031.71,
+      "Maximum_Price": 1397.13
+    },
+    {
+      "State": "chandigarh",
+      "Current_Price": 800.0,
+      "Minimum_Price": 312.5,
+      "Maximum_Price": 975.0
+    },
+    {
+      "State": "chattisgarh",
+      "Current_Price": 1267.92,
+      "Minimum_Price": 1040.0,
+      "Maximum_Price": 1555.0
+    },
+    {
+      "State": "delhi",
+      "Current_Price": 1039.17,
+      "Minimum_Price": 441.67,
+      "Maximum_Price": 1525.0
+    },
+    {
+      "State": "gujarat",
+      "Current_Price": 1205.86,
+      "Minimum_Price": 764.88,
+      "Maximum_Price": 1573.44
+    },
+    {
+      "State": "haryana",
+      "Current_Price": 879.36,
+      "Minimum_Price": 543.45,
+      "Maximum_Price": 1773.91
+    },
+    {
+      "State": "himachal-pradesh",
+      "Current_Price": 1356.94,
+      "Minimum_Price": 814.47,
+      "Maximum_Price": 1827.29
+    },
+    {
+      "State": "jammu-and-kashmir",
+      "Current_Price": 1250.0,
+      "Minimum_Price": 966.67,
+      "Maximum_Price": 1533.33
+    },
+    {
+      "State": "jharkhand",
+      "Current_Price": 1200.0,
+      "Minimum_Price": 1200.0,
+      "Maximum_Price": 1200.0
+    },
+    {
+      "State": "karnataka",
+      "Current_Price": 1568.0,
+      "Minimum_Price": 1141.0,
+      "Maximum_Price": 2130.75
+    },
+    {
+      "State": "kerala",
+      "Current_Price": 3106.84,
+      "Minimum_Price": 2562.35,
+      "Maximum_Price": 3799.14
+    },
+    {
+      "State": "madhya-pradesh",
+      "Current_Price": 824.75,
+      "Minimum_Price": 551.65,
+      "Maximum_Price": 1116.16
+    },
+    {
+      "State": "maharashtra",
+      "Current_Price": 1216.37,
+      "Minimum_Price": 827.5,
+      "Maximum_Price": 1738.88
+    },
+    {
+      "State": "manipur",
+      "Current_Price": 2340.83,
+      "Minimum_Price": 2040.0,
+      "Maximum_Price": 2600.0
     },
     {
       "State": "meghalaya",
