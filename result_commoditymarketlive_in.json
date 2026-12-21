@@ -5102,9 +5102,9 @@
   "2026-12-21": [
     {
       "State": "andhra-pradesh",
-      "Minimum_Price": 0,
-      "Maximum_Price": 0,
-      "Current_Price": 0
+      "Minimum_Price": 2400.0,
+      "Maximum_Price": 3000.0,
+      "Current_Price": 2700.0
     },
     {
       "State": "assam",
@@ -5132,9 +5132,9 @@
     },
     {
       "State": "delhi",
-      "Minimum_Price": 0,
-      "Maximum_Price": 0,
-      "Current_Price": 0
+      "Minimum_Price": 100.0,
+      "Maximum_Price": 1800.0,
+      "Current_Price": 914.0
     },
     {
       "State": "gujarat",
@@ -5174,9 +5174,9 @@
     },
     {
       "State": "madhya-pradesh",
-      "Minimum_Price": 0,
-      "Maximum_Price": 0,
-      "Current_Price": 0
+      "Minimum_Price": 719.57,
+      "Maximum_Price": 1142.65,
+      "Current_Price": 975.65
     },
     {
       "State": "maharashtra",
@@ -5192,9 +5192,9 @@
     },
     {
       "State": "manipur",
-      "Minimum_Price": 0,
-      "Maximum_Price": 0,
-      "Current_Price": 0
+      "Minimum_Price": 1633.33,
+      "Maximum_Price": 2166.67,
+      "Current_Price": 1900.0
     },
     {
       "State": "meghalaya",
@@ -5228,9 +5228,9 @@
     },
     {
       "State": "rajasthan",
-      "Minimum_Price": 0,
-      "Maximum_Price": 0,
-      "Current_Price": 0
+      "Minimum_Price": 742.86,
+      "Maximum_Price": 1064.29,
+      "Current_Price": 906.43
     },
     {
       "State": "tamil-nadu",
